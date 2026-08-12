@@ -5,3 +5,5 @@ modules/vendor/lib/modules/*.ko
 dtbo.img
 Image
 *.zip*
+config.bat
+node_modules
